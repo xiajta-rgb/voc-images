@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">PAPER-FPA-001 技术路线</title>
+  <desc id="desc">从既有六模块成果到期刊论文结论的八阶段受治理研究流程。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f5ef"/><stop offset="1" stop-color="#efe8dc"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#342a1f" flood-opacity=".12"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#a96f16"/></marker>
+    <style>
+      .k{font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif}.mono{font-family:Consolas,monospace}.box{fill:#fffdfa;stroke:#d8cbbb;stroke-width:1.5}.num{fill:#a96f16}.title{fill:#211a14;font-size:19px;font-weight:700}.small{fill:#756454;font-size:13px}.gate{fill:#9b5b0d;font-size:12px;font-weight:700}.head{fill:#2b2118;font-size:30px;font-weight:800}.sub{fill:#776858;font-size:15px}.line{stroke:#a96f16;stroke-width:2.3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1600" height="520" rx="24" fill="url(#bg)"/>
+  <text x="70" y="68" class="k head">Fashion Photography Agent · 期刊级实验技术路线</text>
+  <text x="70" y="97" class="k sub">固定基础模型，研究 Harness / Skill / Prompt Architecture / Memory / Experiment Policy</text>
+  <g filter="url(#shadow)">
+    <g transform="translate(58 145)"><rect class="box" width="170" height="250" rx="14"/><circle class="num" cx="30" cy="31" r="17"/><text x="30" y="36" text-anchor="middle" fill="white" class="mono" font-size="13">01</text><text x="20" y="78" class="k title">问题与创新冻结</text><text x="20" y="111" class="k small">既有六模块成果</text><text x="20" y="132" class="k small">一手文献与研究缺口</text><text x="20" y="183" class="k gate">门：创新对应证据</text></g>
+    <g transform="translate(245 145)"><rect class="box" width="170" height="250" rx="14"/><circle class="num" cx="30" cy="31" r="17"/><text x="30" y="36" text-anchor="middle" fill="white" class="mono" font-size="13">02</text><text x="20" y="78" class="k title">策略空间建模</text><text x="20" y="111" class="k small">P0 固定编译器</text><text x="20" y="132" class="k small">P1 受治理控制器</text><text x="20" y="183" class="k gate">门：单轴变异/可回滚</text></g>
+    <g transform="translate(432 145)"><rect class="box" width="170" height="250" rx="14"/><circle class="num" cx="30" cy="31" r="17"/><text x="30" y="36" text-anchor="middle" fill="white" class="mono" font-size="13">03</text><text x="20" y="78" class="k title">图片实验设计</text><text x="20" y="111" class="k small">场景 × 镜头角色</text><text x="20" y="132" class="k small">配对/随机/盲码</text><text x="20" y="183" class="k gate">门：指纹与 lineage</text></g>
+    <g transform="translate(619 145)"><rect class="box" width="170" height="250" rx="14"/><circle class="num" cx="30" cy="31" r="17"/><text x="30" y="36" text-anchor="middle" fill="white" class="mono" font-size="13">04</text><text x="20" y="78" class="k title">72 图流程 Pilot</text><text x="20" y="111" class="k small">失败率/方差/ICC</text><text x="20" y="132" class="k small">评估流程可行性</text><text x="20" y="183" class="k gate">门：不做主结论</text></g>
+    <g transform="translate(806 145)"><rect class="box" width="170" height="250" rx="14"/><circle class="num" cx="30" cy="31" r="17"/><text x="30" y="36" text-anchor="middle" fill="white" class="mono" font-size="13">05</text><text x="20" y="78" class="k title">功效分析冻结</text><text x="20" y="111" class="k small">Monte Carlo LMM</text><text x="20" y="132" class="k small">SESOI / 90% power</text><text x="20" y="183" class="k gate">门：揭盲前哈希</text></g>
+    <g transform="translate(993 145)"><rect class="box" width="170" height="250" rx="14"/><circle class="num" cx="30" cy="31" r="17"/><text x="30" y="36" text-anchor="middle" fill="white" class="mono" font-size="13">06</text><text x="20" y="78" class="k title">确认性实验</text><text x="20" y="111" class="k small">160–320 图范围</text><text x="20" y="132" class="k small">人评与 AI 分离</text><text x="20" y="183" class="k gate">门：盲评/完整样本</text></g>
+    <g transform="translate(1180 145)"><rect class="box" width="170" height="250" rx="14"/><circle class="num" cx="30" cy="31" r="17"/><text x="30" y="36" text-anchor="middle" fill="white" class="mono" font-size="13">07</text><text x="20" y="78" class="k title">统计与稳健性</text><text x="20" y="111" class="k small">混合效应/非劣效</text><text x="20" y="132" class="k small">Bootstrap/置换</text><text x="20" y="183" class="k gate">门：CI/校正/反证</text></g>
+    <g transform="translate(1367 145)"><rect class="box" width="170" height="250" rx="14"/><circle class="num" cx="30" cy="31" r="17"/><text x="30" y="36" text-anchor="middle" fill="white" class="mono" font-size="13">08</text><text x="20" y="78" class="k title">结论与沉淀</text><text x="20" y="111" class="k small">支持/不支持矩阵</text><text x="20" y="132" class="k small">论文与复现工件</text><text x="20" y="183" class="k gate">门：人工发布 DNA</text></g>
+  </g>
+  <path class="line" d="M228 270 H243"/><path class="line" d="M415 270 H430"/><path class="line" d="M602 270 H617"/><path class="line" d="M789 270 H804"/><path class="line" d="M976 270 H991"/><path class="line" d="M1163 270 H1178"/><path class="line" d="M1350 270 H1365"/>
+  <rect x="58" y="430" width="1479" height="54" rx="12" fill="#fff8e9" stroke="#ddb777"/>
+  <text x="82" y="463" class="k gate" font-size="14">全链路原则：低质量图也是结果 · Pilot 不代替确认性实验 · AI 评分不替代人工主指标 · 量子启发未超过经典退火则删除核心声明</text>
+</svg>
